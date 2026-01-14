@@ -1,0 +1,43 @@
+.root-layout-bg {
+  width: 100%;
+  background-repeat: no-repeat;
+  background-image: radial-gradient(80% 50% at 50% -20%, rgb(204, 230, 255), transparent);
+}
+
+.item-image {
+  width: 100%;
+}
+
+.productList {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+    align-items: center;
+  justify-content: center;
+}
+
+.productItem {
+  padding: 10px;
+}
+
+.productItem img {
+  width:100%;
+  min-height: 325px;
+
+}
+
+.productItem .productDesc {
+  min-height: 100px;
+}
+
+.links {
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+}
+
+.rowBorderCartQty {
+  border:  1px solid grey;
+  border-radius: 5px;
+}
